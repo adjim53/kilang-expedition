@@ -81,9 +81,14 @@ export function Hero() {
           />
           <p className="eyebrow text-amber-400">{EVENT.theme}</p>
 
-          <h1 className="mt-5 max-w-3xl text-[2.9rem] font-semibold leading-[0.98] tracking-tight sm:text-7xl lg:text-[5.4rem]">
-            Meet the last sunrise of 2026 from the <em className="font-medium italic text-amber-400">roof of Gombe.</em>
+          <h1 className="mt-5 max-w-3xl text-[2.1rem] font-semibold uppercase leading-[1.04] tracking-tight sm:text-5xl lg:text-6xl">
+            Kilang Hiking &amp; Mountaineering Expedition{" "}
+            <span className="whitespace-nowrap text-amber-400">2026 Edition</span>
           </h1>
+
+          <p className="mt-5 max-w-2xl font-display text-2xl font-medium leading-snug tracking-tight text-white sm:text-3xl lg:text-4xl">
+            Meet the last sunrise of 2026 from the <em className="font-medium italic text-amber-400">roof of Gombe.</em>
+          </p>
 
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-forest-100 sm:text-xl">
             The Kilang Mountain Expedition returns to Pan Kilang, Kaltungo. Two days, one summit, and a community

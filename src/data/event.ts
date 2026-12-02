@@ -28,6 +28,55 @@ export const CONTACT = {
   ],
 } as const;
 
+/** The organiser behind the expedition, as credited on the official 2026 poster. */
+export const ORGANISER = {
+  name: "Kilang Adventures",
+} as const;
+
+/** "Our overall goal", word for word from the official 2026 poster. */
+export const GOAL =
+  "To transform Kilang Mountain into a symbol of unity, peace, tourism and community development by using adventure as a platform for bringing people together and unlocking the social, cultural and recreational potentials of the community.";
+
+/** The seven core objectives, in the poster's order. */
+export const OBJECTIVES = [
+  "Promotion of Tourism and Cultural Heritage",
+  "Promotion of Unity and Peaceful Coexistence",
+  "Promotion of Leisure and Recreation",
+  "Youth Engagement and Empowerment",
+  "Community Collaboration and Social Integration",
+  "Promotion of Healthy Living",
+  "Establishment of Kilang Mountain as a Tourist Destination",
+] as const;
+
+export type FeatureId =
+  | "lectures"
+  | "medical"
+  | "base-hike"
+  | "mountaineering"
+  | "royal-visit"
+  | "hero"
+  | "dances"
+  | "music"
+  | "rides"
+  | "children";
+
+/** Event features listed on the poster. */
+export const FEATURES: { id: FeatureId; title: string }[] = [
+  { id: "lectures", title: "Special Lectures" },
+  { id: "medical", title: "Medical Checkups" },
+  { id: "base-hike", title: "Hike to the mountain base from the converging point" },
+  { id: "mountaineering", title: "Mountaineering" },
+  { id: "royal-visit", title: "Courtesy visit to our Royal Father" },
+  { id: "hero", title: "Crowning of Kilang Hero" },
+  { id: "dances", title: "Cultural Dances" },
+  { id: "music", title: "Music" },
+  { id: "rides", title: "Horse & Donkey Rides" },
+  { id: "children", title: "Children\u2019s Cruise" },
+];
+
+export const BASE_ACTIVITIES_NOTE =
+  "There will be lots of fun activities at the mountain base while mountaineers climb up and down.";
+
 export type ScheduleItem = {
   id: string;
   day: "Dec 30" | "Dec 31";

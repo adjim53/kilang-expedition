@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Mail, Phone } from "lucide-react";
-import { CONTACT, EVENT } from "@/data/event";
+import { CONTACT, EVENT, ORGANISER } from "@/data/event";
 import { BRAND } from "@/data/brand";
 import { Topo } from "@/components/topo";
 
@@ -54,11 +54,16 @@ export function SiteFooter() {
               </li>
             ))}
           </ul>
+
+          <p className="eyebrow mt-8 text-amber-400">Powered by</p>
+          <p className="mt-3 font-display text-xl font-semibold text-white">{ORGANISER.name}</p>
         </div>
 
         <div>
           <p className="eyebrow text-amber-400">Expedition</p>
           <ul className="mt-4 space-y-3 text-sm">
+            <li><Link href="/#about" className="hover:text-white">Objectives</Link></li>
+            <li><Link href="/#features" className="hover:text-white">Event features</Link></li>
             <li><Link href="/#register" className="hover:text-white">Register to climb</Link></li>
             <li><Link href="/#donate" className="hover:text-white">Donate</Link></li>
             <li><Link href="/#schedule" className="hover:text-white">Schedule</Link></li>
