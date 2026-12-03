@@ -35,16 +35,6 @@ export const LEGEND: LegendChapter[] = [
     fact: { value: "Inselberg", caption: "“island mountain” — volcanic rock above the plain" },
   },
   {
-    id: "kunlung",
-    label: "The Kunlung",
-    title: "The serpent that keeps watch",
-    body: [
-      "Tangale tradition speaks of Kunlung, the ancestral snake totem bound to the mountain and to the people who live beneath it.",
-      "The serpent is remembered as a guardian and a sign of kinship: a reminder that the mountain is not empty ground, and that those who climb it do so as guests of the ancestors.",
-    ],
-    fact: { value: "Kunlung", caption: "the ancestral snake totem of Tangale lore" },
-  },
-  {
     id: "ascent",
     label: "The Ascent",
     title: "One climb, one people",

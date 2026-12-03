@@ -9,6 +9,7 @@ import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 const LINKS = [
+  { href: "/#history", label: "History" },
   { href: "/#legend", label: "The Legend" },
   { href: "/#schedule", label: "Schedule" },
   { href: "/#gallery", label: "Gallery" },
@@ -52,7 +53,7 @@ export function SiteHeader({ solid = false }: { solid?: boolean }) {
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-7 lg:flex" aria-label="Main">
+        <nav className="hidden items-center gap-5 lg:flex xl:gap-7" aria-label="Main">
           {LINKS.map((l) => (
             <Link
               key={l.href}

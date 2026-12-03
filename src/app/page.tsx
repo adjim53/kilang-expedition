@@ -2,6 +2,7 @@ import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { Hero } from "@/components/sections/hero";
 import { About } from "@/components/sections/about";
+import { History } from "@/components/sections/history";
 import { Features } from "@/components/sections/features";
 import { Legend } from "@/components/sections/legend";
 import { Schedule } from "@/components/sections/schedule";
@@ -18,6 +19,7 @@ export default function HomePage() {
       <main>
         <Hero />
         <About />
+        <History />
         <Legend />
         <Schedule />
         <Features />

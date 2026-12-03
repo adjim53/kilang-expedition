@@ -18,7 +18,7 @@ export function Legend() {
           <p className="eyebrow text-clay-500">Folklore &amp; geology</p>
           <h2 className="section-title mt-3 max-w-2xl text-forest-900">The Legend of Pan Kilang</h2>
           <p className="mt-4 max-w-2xl text-lg leading-relaxed text-forest-900/70">
-            Before it was a trail, it was a refuge, a shrine and a landmark. Four chapters of the mountain&apos;s
+            Before it was a trail, it was a refuge, a shrine and a landmark. Three chapters of the mountain&apos;s
             story, as the Tangale people tell it.
           </p>
         </Reveal>

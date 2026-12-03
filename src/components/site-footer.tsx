@@ -63,6 +63,7 @@ export function SiteFooter() {
           <p className="eyebrow text-amber-400">Expedition</p>
           <ul className="mt-4 space-y-3 text-sm">
             <li><Link href="/#about" className="hover:text-white">Objectives</Link></li>
+            <li><Link href="/history" className="hover:text-white">History of Kilang Mountain</Link></li>
             <li><Link href="/#features" className="hover:text-white">Event features</Link></li>
             <li><Link href="/#register" className="hover:text-white">Register to climb</Link></li>
             <li><Link href="/#donate" className="hover:text-white">Donate</Link></li>
